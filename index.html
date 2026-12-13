@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio and resume website of Om Rajnath Pal, Computer Science undergraduate interested in IT and Cybersecurity.">
+  <title>Om Rajnath Pal | Portfolio</title>
+  <style>
+    :root {
+      --ink: #171717;
+      --muted: #666;
+      --line: #e7e7e7;
+      --paper: #fff;
+      --soft: #f6f6f4;
+      --accent: #252525;
+      --max: 1060px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .04em; text-decoration: none; }
+    .navlinks { display: flex; gap: 24px; flex-wrap: wrap; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--ink); }
+    .hero { padding: 88px 0 76px; background: var(--soft); border-bottom: 1px solid var(--line); }
+    .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 700; color: var(--muted); }
+    h1 { font-size: clamp(2.6rem, 7vw, 5.1rem); line-height: 1.05; letter-spacing: -.055em; margin: 14px 0 18px; }
+    .hero p { max-width: 700px; color: #505050; font-size: 1.08rem; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border: 1px solid var(--ink); border-radius: 4px; text-decoration: none; font-weight: 650; font-size: .92rem; transition: .2s; }
+    .btn.primary { background: var(--ink); color: white; }
+    .btn:hover { transform: translateY(-2px); }
+    section { padding: 66px 0; border-bottom: 1px solid var(--line); }
+    .section-head { margin-bottom: 26px; }
+    .section-head span { color: var(--muted); font-size: .78rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 700; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.035em; margin-top: 5px; }
+    .about-copy { max-width: 800px; color: #4e4e4e; font-size: 1.04rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card { border: 1px solid var(--line); padding: 22px; border-radius: 6px; background: white; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 10px; }
+    .card p, .card li { color: var(--muted); font-size: .94rem; }
+    .card ul { padding-left: 18px; }
+    .education-item { display: flex; justify-content: space-between; gap: 20px; padding: 19px 0; border-bottom: 1px solid var(--line); }
+    .education-item:first-of-type { border-top: 1px solid var(--line); }
+    .education-item h3 { font-size: 1.02rem; }
+    .education-item p { color: var(--muted); font-size: .94rem; }
+    .date { white-space: nowrap; color: var(--muted); font-size: .9rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag { background: var(--soft); border: 1px solid var(--line); padding: 7px 12px; border-radius: 3px; font-size: .9rem; }
+    .contact-box { background: var(--soft); border: 1px solid var(--line); padding: 28px; border-radius: 6px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 18px; }
+    .contact-links a { overflow-wrap: anywhere; font-weight: 600; }
+    footer { padding: 25px 0; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 30px, var(--max)); }
+      nav { align-items: flex-start; padding: 16px 0; flex-direction: column; }
+      .navlinks { gap: 13px 18px; }
+      .hero { padding: 62px 0 55px; }
+      section { padding: 48px 0; }
+      .grid { grid-template-columns: 1fr; }
+      .education-item { flex-direction: column; gap: 3px; }
+      .date { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home">OM RAJNATH PAL</a>
+      <div class="navlinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#learning">Learning</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">Computer Science Undergraduate</div>
+        <h1>Om Rajnath Pal</h1>
+        <p>
+          Aspiring IT and Cybersecurity professional building a strong foundation
+          in programming, networking, operating systems and technical problem-solving.
+          Interested in learning, building practical skills and growing through real-world experience.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="#skills">Explore my skills</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><span>01 / About</span><h2>About me</h2></div>
+        <p class="about-copy">
+          I am a Bachelor of Science in Computer Science student with foundational
+          knowledge of Python, C++, networking, operating systems and computer hardware.
+          I am particularly interested in Information Technology and Cybersecurity.
+          I enjoy understanding how systems work, learning new technologies and improving
+          my problem-solving abilities through academic practical work and independent learning.
+          I am currently looking for an opportunity to apply my knowledge, gain practical
+          experience and contribute as a motivated team member.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head"><span>02 / Capabilities</span><h2>Technical skills</h2></div>
+        <div class="grid">
+          <article class="card">
+            <h3>Programming & Development</h3>
+            <ul>
+              <li>Python programming fundamentals</li>
+              <li>C++ programming fundamentals</li>
+              <li>Software development concepts</li>
+              <li>Data analysis fundamentals</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Networking & Cybersecurity</h3>
+            <ul>
+              <li>Networking fundamentals</li>
+              <li>Ethical hacking concepts</li>
+              <li>Network troubleshooting</li>
+              <li>Security awareness and responsible practices</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Operating Systems</h3>
+            <ul>
+              <li>Windows and Linux basics</li>
+              <li>BIOS/UEFI and boot process</li>
+              <li>File management and OS fundamentals</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Hardware & Technical Support</h3>
+            <ul>
+              <li>Computer hardware and software basics</li>
+              <li>System setup and configuration</li>
+              <li>Basic technical troubleshooting</li>
+            </ul>
+          </article>
+        </div>
+        <div style="margin-top:22px">
+          <h3 style="font-size:1rem;margin-bottom:12px">Professional skills</h3>
+          <div class="tags">
+            <span class="tag">Problem-solving</span><span class="tag">Analytical thinking</span>
+            <span class="tag">Team collaboration</span><span class="tag">Communication</span>
+            <span class="tag">Time management</span><span class="tag">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head"><span>03 / Academic background</span><h2>Education</h2></div>
+        <div class="education-item">
+          <div><h3>Bachelor of Science (B.Sc.) — Computer Science</h3><p>Thakur Specialized Degree College, Mumbai, India · Pursuing</p></div>
+          <div class="date">2024 – 2027</div>
+        </div>
+        <div class="education-item">
+          <div><h3>Higher Secondary Education</h3><p>Thakur Vidya Mandir and Junior College, Mumbai, India</p></div>
+          <div class="date">2024</div>
+        </div>
+        <div class="education-item">
+          <div><h3>Secondary School Education</h3><p>Pal Dhamendra High School, Mumbai, India</p></div>
+          <div class="date">2022</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning">
+      <div class="container">
+        <div class="section-head"><span>04 / Continuous development</span><h2>Technical learning</h2></div>
+        <div class="grid">
+          <article class="card">
+            <h3>Cybersecurity & Networking</h3>
+            <p>Learning ethical hacking fundamentals, networking concepts, security awareness and responsible cybersecurity practices.</p>
+          </article>
+          <article class="card">
+            <h3>Linux & System Fundamentals</h3>
+            <p>Practicing Linux commands, file management, operating system concepts and basic system troubleshooting.</p>
+          </article>
+        </div>
+        <div style="margin-top:24px">
+          <h3 style="font-size:1rem;margin-bottom:12px">Certifications & workshops</h3>
+          <div class="tags">
+            <span class="tag">Operating Systems — Saylor.org (2025)</span>
+            <span class="tag">C++ Programming — Saylor.org</span>
+            <span class="tag">Introduction to Python</span>
+            <span class="tag">Alteryx General Knowledge Certificate</span>
+            <span class="tag">Be10x AI Workshop</span>
+            <span class="tag">Science Exhibition (2019)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><span>05 / Contact</span><h2>Let's connect</h2></div>
+        <div class="contact-box">
+          <p>I am open to entry-level opportunities, internships and learning experiences in IT and Cybersecurity.</p>
+          <div class="contact-links">
+            <a href="mailto:palom7003@gmail.com">palom7003@gmail.com</a>
+            <a href="tel:+918591507831">+91 8591507831</a>
+            <a href="https://github.com/ompal8591" target="_blank" rel="noopener">https://github.com/ompal8591</a>
+            <a href="https://linkedin.com/in/om-pal" target="_blank" rel="noopener">https://linkedin.com/in/om-pal</a>
+          </div>
+          <p style="margin-top:14px;color:#666;font-size:.9rem">Mumbai, Maharashtra, India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Om Rajnath Pal. All rights reserved.</div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
